@@ -5,7 +5,7 @@
 
 **Built for my homelab. Shared with the community.**
 
-Practical projects for home automation, networking and self-hosted infrastructure.
+Practical projects for home automation, Android, networking and self-hosted infrastructure.
 
 [Explore the Open Homelab ecosystem](https://github.com/issu-lab/Open-Homelab)
 
@@ -25,29 +25,35 @@ The focus is on practical use, simple architecture, clear documentation and cont
 
 ## Featured Projects
 
+### [noduS](https://github.com/issu-lab/nodus)
+
+A minimal Android launcher built around a notification hub, with a quiet home screen, terminal-style search and portable configuration backups.
+
+**Android · Kotlin · Experimental 0.1.30 Beta**
+
 ### [VinylMatrix Card](https://github.com/issu-lab/vinylmatrix-card)
 
-An animated turntable and cassette music card for Home Assistant, with automatic active-player selection, three styles and light/dark modes. Used regularly in Home Assistant.
+An animated turntable and cassette music card for Home Assistant, with automatic active-player selection, four styles, Music Assistant playlists and light/dark modes. Used regularly in Home Assistant.
 
-**Home Automation · HACS Dashboard Card · Stable 1.0.0**
+**Home Automation · Marketplace/HACS Dashboard Card · Stable 1.1.3**
 
 ### [ThermoMatrix Card](https://github.com/issu-lab/thermomatrix-card)
 
 A modular LCD-inspired climate card for Home Assistant, with visual configuration, responsive controls and support for different languages and themes.
 
-**Home Automation · Active Development**
+**Home Automation · Marketplace/HACS Dashboard Card · Stable 1.5.1**
 
 ### [ThermoPilot](https://github.com/issu-lab/thermopilot)
 
 A native Home Assistant climate controller that unifies sensors, presets and hardware commands with optional dedicated power feedback.
 
-**Home Automation · HACS Integration · Active Development**
+**Home Automation · HACS Integration · Active Development 0.3.0**
 
 ### [Energy Report](https://github.com/issu-lab/energy-report)
 
 A native Home Assistant integration for resilient consumption accounting, monthly cost reports, forecasts and portable CSV history.
 
-**Home Automation · Energy Management · HACS Integration · Stable**
+**Home Automation · Energy Management · Marketplace/HACS Integration · Stable 1.0.4**
 
 ### [Load Manager](https://github.com/issu-lab/load-manager)
 
@@ -67,6 +73,18 @@ A reproducible Matrix-inspired i3 theme for local and remote desktop sessions,
 with automatic backups and checksum-verified installation of Matrix-Icons.
 
 **Infrastructure · Linux Desktop · Active Development**
+
+### [iSSU Material Dark](https://github.com/issu-lab/issu-material-dark)
+
+A flat Material Dark theme for Mozilla Firefox, built around graphite surfaces, restrained contrast and a distraction-free interface.
+
+**Browser Theme · Firefox Add-ons · Stable 3.0**
+
+### [ESPHome Update](https://github.com/issu-lab/esphome-update)
+
+A Home Assistant automation for installing available ESPHome device and add-on updates sequentially.
+
+**Home Automation · ESPHome · Active Development**
 
 ### [IR Thermostat](https://github.com/issu-lab/ir-thermostat)
 
@@ -88,6 +106,7 @@ A modular and documented RouterOS framework focused on structured firewall rules
 
 ## Areas
 
+- **Mobile** — Android, Jetpack Compose and focused personal interfaces
 - **Home Automation** — Home Assistant, AppDaemon and ESPHome
 - **Networking** — MikroTik, VLANs, routing and firewall architecture
 - **Infrastructure** — Proxmox, Docker and self-hosted services
