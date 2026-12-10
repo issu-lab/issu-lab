@@ -33,27 +33,33 @@ A minimal Android launcher built around a notification hub, with a quiet home sc
 
 ### [VinylMatrix Card](https://github.com/issu-lab/vinylmatrix-card)
 
-An animated turntable and cassette music card for Home Assistant, with automatic active-player selection, four styles, Music Assistant playlists and light/dark modes. Used regularly in Home Assistant.
+An animated turntable and cassette music card for Home Assistant, with automatic active-player selection, Vinyl, SL1200, Tape Deck and Compact styles, a Music Assistant library with Playlists, Albums, Artists and Tracks tabs, shared search and light/dark modes. Used regularly in Home Assistant.
 
-**Home Automation · Marketplace/HACS Dashboard Card · Stable 1.1.3**
+**Home Automation · Marketplace Dashboard Card · Stable 1.2.0**
+
+### [AmpMatrix Card](https://github.com/issu-lab/ampmatrix-card)
+
+A compact hi-fi amplifier card for Home Assistant, with an orange segmented LCD, master volume knob, source/EQ selectors and optional script presets. Simulated Chromium checks pass; live feature validation remains pending.
+
+**Home Automation · Marketplace Dashboard Card · Experimental 0.3.0**
 
 ### [ThermoMatrix Card](https://github.com/issu-lab/thermomatrix-card)
 
-A modular LCD-inspired climate card for Home Assistant, with visual configuration, responsive controls and support for different languages and themes.
+A modular LCD-inspired climate card for Home Assistant, with visual configuration, responsive controls and support for different languages, state-colored displays and the Classic green LCD theme in light/dark mode.
 
-**Home Automation · Marketplace/HACS Dashboard Card · Stable 1.5.1**
+**Home Automation · Marketplace Dashboard Card · Stable 1.5.1**
 
 ### [ThermoPilot](https://github.com/issu-lab/thermopilot)
 
 A native Home Assistant climate controller that unifies sensors, presets and hardware commands with optional dedicated power feedback.
 
-**Home Automation · HACS Integration · Active Development 0.3.0**
+**Home Automation · Marketplace Integration · Active Development 0.3.0**
 
 ### [Energy Report](https://github.com/issu-lab/energy-report)
 
 A native Home Assistant integration for resilient consumption accounting, monthly cost reports, forecasts and portable CSV history.
 
-**Home Automation · Energy Management · Marketplace/HACS Integration · Stable 1.0.4**
+**Home Automation · Energy Management · Marketplace Integration · Stable 1.1.6**
 
 ### [Load Manager](https://github.com/issu-lab/load-manager)
 
