@@ -25,78 +25,95 @@ The focus is on practical use, simple architecture, clear documentation and cont
 
 ## Featured Projects
 
-### [noduS](https://github.com/issu-lab/nodus)
+### [loadManager](https://github.com/issu-lab/loadmanager)
 
-A minimal Android launcher built around a notification hub, with a quiet home screen, terminal-style search and portable configuration backups.
+A native Home Assistant integration that sheds and restores configured loads according to power thresholds and priority. Supervised switch, climate and two-load trials passed at Lodi.
 
-**Android · Kotlin · Experimental 0.1.30 Beta**
-
-### [VinylMatrix Card](https://github.com/issu-lab/vinylmatrix-card)
-
-An animated turntable and cassette music card for Home Assistant, with automatic active-player selection, Vinyl, SL1200, Tape Deck and Compact styles, a Music Assistant library with Playlists, Albums, Artists and Tracks tabs, shared search and light/dark modes. Used regularly in Home Assistant.
-
-**Home Automation · Marketplace Dashboard Card · Stable 1.2.0**
-
-### [AmpMatrix Card](https://github.com/issu-lab/ampmatrix-card)
-
-A compact hi-fi amplifier card for Home Assistant, with an orange segmented LCD, master volume knob, source/EQ selectors and optional script presets. Simulated Chromium checks pass; live feature validation remains pending.
-
-**Home Automation · Marketplace Dashboard Card · Experimental 0.3.0**
-
-### [ThermoMatrix Card](https://github.com/issu-lab/thermomatrix-card)
-
-A modular LCD-inspired climate card for Home Assistant, with visual configuration, responsive controls and support for different languages, state-colored displays and the Classic green LCD theme in light/dark mode.
-
-**Home Automation · Marketplace Dashboard Card · Stable 1.5.1**
-
-### [ThermoPilot](https://github.com/issu-lab/thermopilot)
-
-A native Home Assistant climate controller that unifies sensors, presets and hardware commands with optional dedicated power feedback.
-
-**Home Automation · Marketplace Integration · Active Development 0.3.0**
+**Stable · 0.1.0**
 
 ### [Energy Report](https://github.com/issu-lab/energy-report)
 
-A native Home Assistant integration for resilient consumption accounting, monthly cost reports, forecasts and portable CSV history.
+A native Home Assistant integration for consumption tracking, monthly cost reports, forecasts and portable CSV history. It preserves the energy ledger across meter resets and replacements. Production use has been validated.
 
-**Home Automation · Energy Management · Marketplace Integration · Stable 1.1.6**
+**Stable · 1.1.6**
 
-### [Load Manager](https://github.com/issu-lab/load-manager)
+### [VinylMatrix Card](https://github.com/issu-lab/vinylmatrix-card)
 
-An AppDaemon application that monitors electrical consumption and manages configured loads through Home Assistant.
+An animated turntable and cassette card for Home Assistant, with active-player selection and Music Assistant library browsing and playback. Used regularly in Home Assistant.
 
-**Home Automation · Energy Management · Active Development**
+**Stable · [1.2.0](https://github.com/issu-lab/vinylmatrix-card/releases/tag/v1.2.0)**
+
+### [ThermoMatrix Card](https://github.com/issu-lab/thermomatrix-card)
+
+A compact LCD-inspired climate card for Home Assistant, with visual configuration and Classic green or state-colored styling in light and dark modes. Used in my homelab.
+
+**Stable · 1.5.1**
+
+### [noduS](https://github.com/issu-lab/nodus)
+
+A minimal Android launcher with a notification hub, terminal-style search, configurable widgets and portable configuration backups. Initial phone trials have taken place. Device validation for this beta is still open.
+
+**Experimental · 0.1.30 beta**
+
+---
+
+## Projects in Testing
+
+### [ThermoPilot](https://github.com/issu-lab/thermopilot)
+
+A native Home Assistant climate controller that combines sensors, presets and hardware commands, with optional dedicated power feedback. The project is testing 0.3.1.
+
+**Active Development · 0.3.1 testing · 0.3.0 tagged**
+
+### [AmpMatrix Card](https://github.com/issu-lab/ampmatrix-card)
+
+A compact hi-fi amplifier card for Home Assistant with direct volume, source and EQ controls and optional script presets. Chromium simulation checks passed for 0.3.0. Live-device validation and Marketplace installation checks remain open.
+
+**Experimental · 0.3.0 published · 0.3.1 prepared**
+
+---
+
+## Other Projects
 
 ### [Matrix Home](https://github.com/issu-lab/matrix-home)
 
-A self-hosted dashboard for organizing and accessing personal services and homelab applications.
+A self-hosted dashboard for organizing and accessing personal services. Used in my homelab.
 
-**Infrastructure · Docker · Active Development**
+**Active Development · 1.3.10 documented**
 
 ### [i3 Matrix](https://github.com/issu-lab/i3-matrix)
 
-A reproducible Matrix-inspired i3 theme for local and remote desktop sessions,
-with automatic backups and checksum-verified installation of Matrix-Icons.
+A reproducible i3 desktop theme for local and remote sessions, with automatic backups and checksum-verified installation of Matrix-Icons. Used in my homelab.
 
-**Infrastructure · Linux Desktop · Active Development**
+**Active Development**
 
 ### [iSSU Material Dark](https://github.com/issu-lab/issu-material-dark)
 
-A flat Material Dark theme for Mozilla Firefox, built around graphite surfaces, restrained contrast and a distraction-free interface.
+A Material Dark theme for Firefox, built around graphite surfaces and restrained contrast.
 
-**Browser Theme · Firefox Add-ons · Stable 3.0**
+**Stable · 3.0**
+
+---
+
+## On Hold and Superseded
 
 ### [ESPHome Update](https://github.com/issu-lab/esphome-update)
 
-A Home Assistant automation for installing available ESPHome device and add-on updates sequentially.
+A Home Assistant automation for sequential ESPHome device and add-on updates. Further work is deferred while I decide what to do with the project.
 
-**Home Automation · ESPHome · Active Development**
+**On hold · Status under review**
+
+### [Load Manager (AppDaemon)](https://github.com/issu-lab/load-manager)
+
+The original AppDaemon load controller. Its Lodi deployment was retired after the move to [loadManager](https://github.com/issu-lab/loadmanager).
+
+**Superseded by loadManager**
 
 ### [IR Thermostat](https://github.com/issu-lab/ir-thermostat)
 
-A legacy AppDaemon climate controller that uses power consumption as real-world feedback for stateless infrared devices. It has been superseded by [ThermoPilot](https://github.com/issu-lab/thermopilot) and is retained for reference.
+The earlier AppDaemon controller for stateless infrared devices, retained for reference. Its successor is [ThermoPilot](https://github.com/issu-lab/thermopilot).
 
-**Home Automation · AppDaemon · Superseded**
+**Superseded by ThermoPilot**
 
 ---
 
