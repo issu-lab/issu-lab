@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="assets/issu-profile-banner.png" alt="iSSU Open Homelab Projects" width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/issu-lab/issu-lab/main/assets/issu-profile-banner-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/issu-lab/issu-lab/main/assets/issu-profile-banner-light.png">
+  <img src="https://raw.githubusercontent.com/issu-lab/issu-lab/main/assets/issu-profile-banner-light.png" alt="iSSU Open Homelab Projects" width="100%">
+</picture>
 <br>
 
 **Built for my homelab. Shared with the community.**
@@ -153,6 +157,10 @@ A modular and documented RouterOS framework focused on structured firewall rules
 
 **Build for yourself. Share what works.**
 
-[Open Homelab](https://github.com/issu-lab/Open-Homelab)
+<a href="https://github.com/issu-lab/Open-Homelab">
+  <img src="https://raw.githubusercontent.com/issu-lab/issu-lab/main/assets/issu-open-homelab-badge.png"
+       alt="Explore iSSU Open Homelab"
+       width="480">
+</a>
 
 </div>
