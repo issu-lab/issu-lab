@@ -49,27 +49,27 @@ A compact LCD-inspired climate card for Home Assistant, with visual configuratio
 
 **Stable · 1.5.1**
 
-### [noduS](https://github.com/issu-lab/nodus)
+### [ThermoPilot](https://github.com/issu-lab/thermopilot)
 
-A minimal Android launcher with a notification hub, terminal-style search, configurable widgets and portable configuration backups. Initial phone trials have taken place. Device validation for this beta is still open.
+A native Home Assistant climate controller that combines sensors, presets and hardware commands, with optional dedicated power feedback. Runs reliably in both of my test sites.
 
-**Experimental · 0.1.30 beta**
+**Stable in both test sites · 0.3.0 tagged**
+
+### [AmpMatrix Card](https://github.com/issu-lab/ampmatrix-card)
+
+A compact hi-fi amplifier card for Home Assistant with direct volume, source and EQ controls and optional script presets. Runs reliably in both of my test sites. Marketplace installation and upgrade are separate checks.
+
+**Stable in both test sites · 0.3.0 published**
 
 ---
 
 ## Projects in Testing
 
-### [ThermoPilot](https://github.com/issu-lab/thermopilot)
+### [noduS](https://github.com/issu-lab/nodus)
 
-A native Home Assistant climate controller that combines sensors, presets and hardware commands, with optional dedicated power feedback. The project is testing 0.3.1.
+A minimal Android launcher with a notification hub, terminal-style search, configurable widgets and portable configuration backups. Initial phone trials have taken place. Device validation for this beta is still open.
 
-**Active Development · 0.3.1 testing · 0.3.0 tagged**
-
-### [AmpMatrix Card](https://github.com/issu-lab/ampmatrix-card)
-
-A compact hi-fi amplifier card for Home Assistant with direct volume, source and EQ controls and optional script presets. Chromium simulation checks passed for 0.3.0. Live-device validation and Marketplace installation checks remain open.
-
-**Experimental · 0.3.0 published · 0.3.1 prepared**
+**Experimental · 0.1.30 beta**
 
 ---
 
